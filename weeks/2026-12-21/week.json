@@ -1,6 +1,6 @@
 {
  "week": "2026-12-21",
- "note": "Christmas week: posts Mon/Tue/Wed",
+ "note": "Christmas week: Tyler (Nov 30) - holiday weeks post Mon/Tue only; Wed post skipped",
  "posts": [
   {
    "day": "Mon",
@@ -24,7 +24,9 @@
    "account": "Tyler Toby (personal)",
    "file": "3-Wed-2026-12-23-Personal.txt",
    "graphic": "Dec-23-Personal-AI.jpg",
-   "link": "https://oppaday.com/ai-cold-email-human-review-checklist/"
+   "link": "https://oppaday.com/ai-cold-email-human-review-checklist/",
+   "skip": true,
+   "skip_reason": "Holiday week: Mon/Tue only (Tyler, Nov 30)"
   }
  ],
  "source": {

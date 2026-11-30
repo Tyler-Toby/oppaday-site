@@ -1,6 +1,6 @@
 {
  "week": "2026-12-28",
- "note": "New Year's week: posts Mon/Tue/Wed",
+ "note": "New Year's week: Tyler (Nov 30) - holiday weeks post Mon/Tue only; Wed post skipped",
  "posts": [
   {
    "day": "Mon",
@@ -24,7 +24,9 @@
    "account": "Tyler Toby (personal)",
    "file": "3-Wed-2026-12-30-Personal.txt",
    "graphic": "Dec-30-Personal-New-Year.jpg",
-   "link": "https://oppaday.com/new-year-outbound-reset/"
+   "link": "https://oppaday.com/new-year-outbound-reset/",
+   "skip": true,
+   "skip_reason": "Holiday week: Mon/Tue only (Tyler, Nov 30)"
   }
  ],
  "source": {
