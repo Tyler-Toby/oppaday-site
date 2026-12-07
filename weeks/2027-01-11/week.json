@@ -8,7 +8,19 @@
    "account": "Tyler Toby (personal)",
    "file": "1-Tue-2027-01-12-Personal.txt",
    "graphic": "Jan-12-Personal-LinkedIn.jpg",
-   "link": "https://oppaday.com/cold-email-vs-linkedin-outreach-b2b/"
+   "link": "https://oppaday.com/cold-email-vs-linkedin-outreach-b2b/",
+   "skip": true,
+   "skip_reason": "Moved to 2027-01-21 - Tyler (Dec 7): fractional series takes this Tuesday"
+  },
+  {
+   "day": "Tue",
+   "date": "2027-01-12",
+   "account": "Tyler Toby (personal)",
+   "file": "1-Tue-2027-01-12-Personal-Fractional.txt",
+   "graphic": "Jan-12-Personal-Fractional.jpg",
+   "link": "https://oppaday.com/full-time-vs-fractional-vp-sales/",
+   "alt_title": "Full-Time VP of Sales or a Fractional Leader With an Engine?",
+   "series": "fractional"
   },
   {
    "day": "Wed",

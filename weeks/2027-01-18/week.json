@@ -1,0 +1,37 @@
+{
+ "week": "2027-01-18",
+ "note": "Fractional series week (Tyler, Dec 7): Tue fractional article 4; Wed/Thu = personal posts moved off Jan 5 and Jan 12",
+ "posts": [
+  {
+   "day": "Tue",
+   "date": "2027-01-19",
+   "account": "Tyler Toby (personal)",
+   "file": "1-Tue-2027-01-19-Personal-Fractional.txt",
+   "graphic": "Jan-19-Personal-Fractional.jpg",
+   "link": "https://oppaday.com/signs-you-need-a-sales-leader/",
+   "alt_title": "Five Signs You Need a Sales Leader, Not Another Rep",
+   "series": "fractional"
+  },
+  {
+   "day": "Wed",
+   "date": "2027-01-20",
+   "account": "Tyler Toby (personal)",
+   "file": "1-Wed-2027-01-20-Personal-KPIs.txt",
+   "graphic": "Jan-20-Personal-KPIs.jpg",
+   "link": "https://oppaday.com/right-kpis-outbound-sales-process/",
+   "alt_title": "The Right KPIs for an Outbound Sales Process",
+   "moved_from": "2027-01-04 Tue 2027-01-05"
+  },
+  {
+   "day": "Thu",
+   "date": "2027-01-21",
+   "account": "Tyler Toby (personal)",
+   "file": "1-Thu-2027-01-21-Personal-LinkedIn.txt",
+   "graphic": "Jan-21-Personal-LinkedIn.jpg",
+   "link": "https://oppaday.com/cold-email-vs-linkedin-outreach-b2b/",
+   "alt_title": "Cold Email vs LinkedIn Outreach: Where Each Wins for B2B",
+   "moved_from": "2027-01-11 Tue 2027-01-12"
+  }
+ ],
+ "status": "ready"
+}

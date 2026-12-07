@@ -8,7 +8,19 @@
    "account": "Tyler Toby (personal)",
    "file": "1-Tue-2026-12-08-Personal.txt",
    "graphic": "Dec-8-Personal-Follow-Ups.jpg",
-   "link": "https://oppaday.com/b2b-cold-email-follow-up-sequence/"
+   "link": "https://oppaday.com/b2b-cold-email-follow-up-sequence/",
+   "skip": true,
+   "skip_reason": "Moved to 2027-01-26 - Tyler (Dec 7): fractional series takes this Tuesday"
+  },
+  {
+   "day": "Tue",
+   "date": "2026-12-08",
+   "account": "Tyler Toby (personal)",
+   "file": "1-Tue-2026-12-08-Personal-Fractional.txt",
+   "graphic": "Dec-8-Personal-Fractional.jpg",
+   "link": "https://oppaday.com/fractional-vp-sales-with-sales-engine/",
+   "alt_title": "A Fractional VP of Sales Who Brings the Sales Engine",
+   "series": "fractional"
   },
   {
    "day": "Wed",

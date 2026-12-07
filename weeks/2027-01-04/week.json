@@ -8,7 +8,19 @@
    "account": "Tyler Toby (personal)",
    "file": "1-Tue-2027-01-05-Personal.txt",
    "graphic": "Jan-5-Personal-KPIs.jpg",
-   "link": "https://oppaday.com/right-kpis-outbound-sales-process/"
+   "link": "https://oppaday.com/right-kpis-outbound-sales-process/",
+   "skip": true,
+   "skip_reason": "Moved to 2027-01-20 - Tyler (Dec 7): fractional series takes this Tuesday"
+  },
+  {
+   "day": "Tue",
+   "date": "2027-01-05",
+   "account": "Tyler Toby (personal)",
+   "file": "1-Tue-2027-01-05-Personal-Fractional.txt",
+   "graphic": "Jan-5-Personal-Fractional.jpg",
+   "link": "https://oppaday.com/fractional-vp-sales-first-30-days/",
+   "alt_title": "The First 30 Days With a Fractional VP of Sales",
+   "series": "fractional"
   },
   {
    "day": "Wed",
